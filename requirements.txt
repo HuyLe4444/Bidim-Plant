@@ -1,0 +1,6 @@
+# Tested with Python 3.14.2 (64-bit, Windows 11)
+numpy==2.5.1
+scipy==1.18.1
+pandas==3.0.5
+opencv-python-headless==5.0.0.93
+matplotlib==3.11.1
