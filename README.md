@@ -42,7 +42,7 @@ Running all four species takes about 10–15 minutes on a desktop PC.
 
 ## 3. Input data
 
-**Masks.** Download the dataset from Zenodo:[ _DOI to be filled in_](https://zenodo.org/records/24213809)
+**Masks.** Download the dataset from Zenodo:[Link](https://zenodo.org/records/24213809)
 (`BiDim-Plant_Buckwheat.zip`, `_Sunflower.zip`, `_GreenBasil.zip`, `_Millet.zip`). Unzip all four
 archives into one folder. The script expects this layout:
 
